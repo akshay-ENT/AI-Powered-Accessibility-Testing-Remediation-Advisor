@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>{{ title or "Demo Store" }}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="nav">
+    <div class="nav-item" onclick="location.href='/'">Home</div>
+    <div class="nav-item" onclick="location.href='/about'">About</div>
+    <div class="nav-item" onclick="location.href='/products'">Products</div>
+    <div class="nav-item" onclick="location.href='/contact'">Contact</div>
+  </div>
+  <div class="content">
+    {% block content %}{% endblock %}
+  </div>
+  <footer>
+    <nav aria-label="Footer">
+      <a href="/">Home</a>
+      <a href="/about">About</a>
+      <a href="/products">Products</a>
+      <a href="/contact">Contact</a>
+    </nav>
+  </footer>
+</body>
+</html>

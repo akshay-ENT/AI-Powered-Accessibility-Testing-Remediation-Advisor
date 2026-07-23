@@ -1,0 +1,17 @@
+playwright>=1.45
+requests>=2.31
+pydantic>=2.7
+pydantic-settings>=2.3
+python-dotenv>=1.0
+langchain>=1.0
+langchain-core>=0.2
+langchain-ollama>=0.1
+ollama>=0.3
+flask>=3.0
+streamlit>=1.35
+pandas>=2.2
+pytest>=8.0
+
+# Needed on Windows machines behind a corporate SSL-intercepting proxy;
+# patches Python's ssl module to trust the Windows certificate store.
+pip-system-certs

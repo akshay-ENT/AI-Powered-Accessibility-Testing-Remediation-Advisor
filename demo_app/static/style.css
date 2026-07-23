@@ -1,0 +1,41 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.nav {
+  display: flex;
+  gap: 1rem;
+  background-color: #222222;
+  padding: 1rem;
+}
+
+/* Intentionally low contrast: #444 text on #222 background (~1.6:1 ratio) */
+.nav-item {
+  color: #444444;
+  cursor: pointer;
+}
+
+.content {
+  padding: 2rem;
+}
+
+.low-contrast {
+  color: #333333;
+  background-color: #ffffff;
+}
+
+.price {
+  color: #4a4a4a;
+}
+
+.submit-btn {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background-color: #2b6cb0;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+}
